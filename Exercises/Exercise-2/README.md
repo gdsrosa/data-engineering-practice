@@ -1,4 +1,4 @@
-## Exercise #2 - WebScraping and File Downloading with Python.
+# Exercise #2 - WebScraping and File Downloading with Python
 
 In this second exercise you will practice your Python skills again,
 we will extend upon the idea of downloading files from `HTTP` sources
@@ -7,23 +7,24 @@ with Python, but add a twist.
 You will have to scrape an `HTML` directory listing, compare modification
 timestamps, and identify the correct file to build a URL for downloading it.
 
+## Setup
 
-#### Setup
-1. Change directories at the command line 
+1. Change directories at the command line
    to be inside the `Exercise-2` folder `cd Exercises/Exercise-2`
-   
+
 2. Run `docker build --tag=exercise-2 .` to build the `Docker` image.
 
 3. There is a file called `main.py` in the `Exercise-2` directory, this
 is where you `Python` code to complete the exercise should go.
-   
+
 4. Once you have finished the project or want to test run your code,
    run the following command `docker-compose up run` from inside the `Exercises/Exercise-2` directory
 
-#### Problems Statement
+### Problems Statement
+
 You need to download a file of weather data from NOAA's directory listing:
 
-https://www.ncei.noaa.gov/data/local-climatological-data/access/2021/
+<https://www.ncei.noaa.gov/data/local-climatological-data/access/2021/>
 
 Use Python to scrape the listing and select the CSV file with the most recent
 `Last modified` timestamp. If multiple CSV files share that timestamp, choose
@@ -49,6 +50,7 @@ non-numeric values from the maximum calculation. Print all records tied for the
 highest temperature, not just the first one.
 
 Generally, your script should do the following ...
+
 1. Fetch the contents of `https://www.ncei.noaa.gov/data/local-climatological-data/access/2021/`.
 2. Scrape the CSV links and their modification timestamps, then select a file using the rules above.
 3. Build the `URL` required to download this file, and write the file locally.
